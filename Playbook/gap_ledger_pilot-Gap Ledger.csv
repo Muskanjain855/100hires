@@ -1,0 +1,21 @@
+Citation–Recommendation Gap Ledger — Pilot,,,,,,,,,
+"AI-Powered SEO Content Production Playbook — Original Idea, pilot run 05.08.2026. See 'Methodology & Limits' tab before using these numbers for anything client-facing.",,,,,,,,,
+,,,,,,,,,
+Query,Category,"Domain(s) that self-cited
+(own ""best X"" listicle)",Self-Cited as Source? (Y/N),Won Top Recommendation? (Y/N/Partial),"Gap: Cited, Not Recommended",Earned Rec. Without Self-Citing,Format Tag,"Linked Expert / Company
+(from research/sources.md)",Notes
+best AI SEO content optimization tool,Tool roundup,rankability.com,Y,N,1,0,"Self-authored ""best X"" listicle (ranks itself #1 on price-to-value)",Nathan Gotch / Rankability (source #6),"Final blended answer named Semrush One and Surfer SEO as top picks; Rankability appeared only under ""Other Strong Contenders."""
+best answer engine optimization AEO platform 2026,Tool roundup,scrunch.com; tryprofound.com,Y,Y,0,0,"Self-authored ""best X"" listicle",(no direct tie to a profiled expert),"Counterexample: both self-citing domains' own top picks (Scrunch, Profound) were carried into the final blended recommendation."
+best AI content marketing agency for AI search visibility,Agency roundup,searchbloom.com; contensifyhq.com; contentmanics.com,Y,Y,0,0,"Self-authored ""best X"" listicle",(no direct tie to a profiled expert),"Counterexample. Separately notable: Single Grain (Eric Siu, source #8) did not appear anywhere in this result set despite being a real agency in this exact category — an invisibility case, not a gap case."
+best AI visibility tracking tool ChatGPT Perplexity citations,Tool roundup,rivo.io; position.digital; frase.io; seeklab.io; llmpulse.ai; visiblie.com; therankmasters.com,Y,Partial,0,0,"7 competing self-authored listicles, each naming a different #1",(no direct tie to a profiled expert),"Ambiguous: Frase's self-declared #1 was echoed, but the answer's actual first-named pick (Mentionova) did not self-cite in this result set — same pattern as the MarketMuse row below, on a smaller scale."
+best topical authority content tool SEO,Tool roundup,(none found — MarketMuse did not self-publish a ranked listicle in this result set),N,Y,0,1,Third-party mentions only,Jeff Coyle / MarketMuse (source #5),"Cleanest positive case for recommendation #9: MarketMuse won the top, most-substantively-described recommendation slot without self-citing at all."
+best AI SEO content writing tool for agencies,Tool roundup,rankability.com,Y,N,1,0,"Self-authored ""best X"" listicle",Nathan Gotch / Rankability (source #6),"Second confirming data point: final answer (AirOps, Semrush, Outranking, Sight AI, Writesonic) did not include Rankability at all."
+,,,,,,,,,
+Summary,,,,,,,,,
+Rows where a domain self-cited (own listicle found),,,,,,5,,,
+"Of those, rows where the self-citing domain also won the top recommendation",,,,,,2,,,
+Cited-but-not-recommended gap count,,,,,,2,,,
+Cited-but-not-recommended gap rate (of self-citing rows),,,,,,40%,,,
+Rows where a brand won the top recommendation WITHOUT self-citing,,,,,,1,,,
+,,,,,,,,,
+"For comparison: Lily Ray's own published sample (100 B2B ""best [category]"" queries, April–June 2026) found a 69% cited-but-not-recommended gap rate. This pilot's gap rate is lower and the sample is 16x smaller (6 queries vs. 100) — read as ""the pattern replicates directionally, category density seems to matter, this does not overturn or confirm her number.""",,,,,,,,,

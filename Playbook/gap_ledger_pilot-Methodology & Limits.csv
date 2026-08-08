@@ -1,0 +1,16 @@
+Methodology & Limits
+
+What this is
+"A pilot run of the ""Citation-Recommendation Gap Ledger"" proposed in Part 4 of PLAYBOOK.md. It turns Lily Ray's one-time finding (self-promotional ""best X"" listicles get cited but lose the actual recommendation 69% of the time, per her 100-query sample) into a repeatable measurement practice, tagged by content format and tied back to specific companies from this repo's research."
+
+How the data was actually collected — read this before trusting the numbers
+"I do not have live API or browser access to ChatGPT, Perplexity, or Google AI Overviews in this environment. What I used instead was a general web-search tool that returns real search-result links plus an AI-generated synthesis of those results — mechanically similar to how an AI Overview or Perplexity answer is built (retrieve, then synthesize), but it is not the same product, model, or ranking system. Treat every row here as a directional proxy for the phenomenon, not as a literal record of what ChatGPT or Google would show a real user. This is the same caveat this playbook already applies to every vendor-reported statistic — it applies to my own new data too."
+
+"How ""self-cited"" and ""won the recommendation"" were classified"
+"""Self-cited"" = the domain's own blog post (a ""best X"" or ""X tested"" listicle it published) appeared in the search-tool's list of source links for that query. ""Won the top recommendation"" = that domain was named as the top pick, or one of a small named top tier, in the tool's synthesized answer paragraph. This is a manual, qualitative read of each result set by the document's author, not an automated classifier — a second reader might draw the line slightly differently on the ""Partial"" row."
+
+Sample size and what it does and doesn't show
+"Six queries. This is a pilot demonstrating the mechanism and the tracking method work, not a statistically powered replication of Lily Ray's 100-query study. The pilot's gap rate came in lower than her published 69%, and two rows (AEO platforms, AI agencies) are clean counterexamples where self-citation converted directly into recommendation. Read that as a real, honest finding, not noise to explain away: it suggests the effect may be stronger in categories with few competing self-published ""best X"" posts (Lily Ray's B2B sample) than in categories saturated with dozens of competing tool round-ups, where many self-declared ""winners"" get folded into a single blended answer instead of one winner being picked over another."
+
+How to run this for real
+"Swap the manual web-search step for an actual AI-visibility tool export (Ahrefs Brand Radar, Semrush AI Toolkit, Profound, Otterly.AI, or similar — several are named in the pilot's own search results) or for manually logged screenshots of real ChatGPT/Perplexity/AI Overview answers. Feed the same four fields (query, self-cited Y/N, won recommendation Y/N, format tag) into gap_ledger.py (companion script, same folder) to get the same summary statistics on a real, larger dataset."
