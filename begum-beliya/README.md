@@ -13,3 +13,8 @@ Open `content-plan.html` in a browser. It contains:
 - Realistic follower targets and what 30k per platform would take
 
 Research note: direct access to the social platforms was blocked from the work environment, so the findings come from web search and press coverage. Follower counts are as of Sept 2026. Replace every `[fill]` with real business numbers before posting.
+
+## Ready-to-paste post copy
+
+- `post-copy.html` (loads `posts.js`): all 85 posts written out in full, with a Copy button on each block, filters by platform and month, and "mark posted" tracking.
+- `post-copy.md`: the same copy as a plain Markdown file.

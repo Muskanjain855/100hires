@@ -1,0 +1,161 @@
+<title>Begum Beliya Post Copy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Hind:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#EDF1EE; --paper:#F8FAF8; --ink:#1F1A22; --muted:#5B5560; --line:#CBD3CE;
+  --plum:#5B2A52; --gold:#A8812F; --teal:#1F6B69; --chip:#E1E7E3; --on-plum:#F8F1F6;
+  --copy-bg:#F2F4F2; --done:#E4EDE6;
+  --display:"Rozha One","Georgia",serif; --body:"Hind","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){color-scheme:dark;
+    --ground:#151217; --paper:#1D191F; --ink:#ECE6EA; --muted:#A99FA8; --line:#3A333C;
+    --plum:#D59BC8; --gold:#D5AE5C; --teal:#6FC1BC; --chip:#2A242C; --on-plum:#1B1119;
+    --copy-bg:#231E25; --done:#1F2A24;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+  --ground:#151217; --paper:#1D191F; --ink:#ECE6EA; --muted:#A99FA8; --line:#3A333C;
+  --plum:#D59BC8; --gold:#D5AE5C; --teal:#6FC1BC; --chip:#2A242C; --on-plum:#1B1119;
+  --copy-bg:#231E25; --done:#1F2A24;}
+*{box-sizing:border-box}
+body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;padding-inline:16px;padding-block:0 64px}
+.wrap{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+h1,h2{font-family:var(--display);font-weight:400;margin:0;line-height:1.15;text-wrap:balance;color:var(--plum)}
+h1{font-size:clamp(2rem,5vw,3rem)}
+h2{font-size:1.3rem}
+p{margin:0;max-width:68ch}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+header{display:flex;flex-direction:column;gap:12px;padding-block:44px 4px}
+.band{height:14px;border-radius:2px;background:repeating-linear-gradient(90deg,var(--plum) 0 14px,var(--gold) 14px 16px,var(--teal) 16px 22px,var(--gold) 22px 24px);box-shadow:inset 0 3px 0 var(--gold),inset 0 -3px 0 var(--gold)}
+.note{border-left:3px solid var(--gold);background:var(--paper);padding:12px 16px;border-radius:0 4px 4px 0;font-size:.94rem}
+.note p{max-width:none}
+code{font-family:var(--mono);font-size:.85em;background:var(--chip);padding:1px 5px;border-radius:2px}
+
+.tools{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ground);padding-block:10px;display:flex;flex-direction:column;gap:8px;border-bottom:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.row .lbl{font-family:var(--mono);font-size:.7rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;min-width:68px}
+.fbtn{font-family:var(--mono);font-size:.76rem;padding:5px 11px;border-radius:99px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.fbtn[aria-pressed="true"]{background:var(--plum);color:var(--on-plum);border-color:var(--plum)}
+input[type=search]{flex:1;min-width:0;font:inherit;font-size:.92rem;padding:7px 12px;border-radius:4px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.chk{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;color:var(--muted);cursor:pointer}
+.count{font-family:var(--mono);font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+
+.month{font-family:var(--display);font-size:1.7rem;color:var(--plum);padding-top:14px}
+.post{background:var(--paper);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.post.done{background:var(--done)}
+.post.done .fields{opacity:.6}
+.phead{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.phead .day{font-family:var(--mono);font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums;min-width:86px}
+.tag{font-family:var(--mono);font-size:.7rem;padding:2px 7px;border-radius:2px;color:#fff;white-space:nowrap}
+.p-IG{background:#8E3B5E}.p-YT{background:#A3162B}.p-LI{background:#1F5C8A}.p-FB{background:#3B5998}.p-NL{background:#7A6428}
+.fmt{font-size:.8rem;color:var(--muted)}
+.phead h2{flex-basis:100%;font-size:1.2rem}
+.phead .acts{margin-left:auto;display:flex;gap:6px}
+.fields{display:flex;flex-direction:column}
+.field{padding:12px 16px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.field:first-child{border-top:0}
+.fh{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.fh .name{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.fh .chars{font-family:var(--mono);font-size:.68rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.fh .chars.over{color:#B3261E}
+pre{margin:0;white-space:pre-wrap;word-wrap:break-word;font-family:var(--body);font-size:.94rem;line-height:1.55;background:var(--copy-bg);padding:12px;border-radius:4px;max-width:100%}
+pre mark{background:#F3DE9C;color:#3B2238;border-radius:2px;padding:0 2px}
+.cbtn{font-family:var(--mono);font-size:.72rem;padding:4px 10px;border-radius:3px;border:1px solid var(--plum);background:transparent;color:var(--plum);cursor:pointer;white-space:nowrap}
+.cbtn.ok{background:var(--teal);border-color:var(--teal);color:#fff}
+.dbtn{font-family:var(--mono);font-size:.72rem;padding:4px 10px;border-radius:3px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.dbtn[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.empty{padding:20px;color:var(--muted);text-align:center}
+@media (max-width:600px){ .row .lbl{min-width:100%} .phead .acts{margin-left:0} }
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">Ready-to-paste copy · 29 Sep – 31 Dec 2026</div>
+  <h1>Begum Beliya Post Copy</h1>
+  <p>Every post from the content calendar, written out in full: Instagram captions and on-screen text, LinkedIn posts, Facebook posts in Hindi and English, YouTube titles, descriptions and script outlines, and all 7 newsletters. Each block has its own Copy button.</p>
+  <div class="note"><p>Anything <mark style="background:#F3DE9C;color:#3B2238;padding:0 3px;border-radius:2px">[fill: …]</mark> is highlighted. Replace it with a real detail, such as a price, a weaver's name or a result, before posting. Reels also go to Facebook and YouTube Shorts with the same caption. "Mark posted" is saved only in this browser.</p></div>
+  <div class="band" aria-hidden="true"></div>
+</header>
+
+<div class="tools">
+  <div class="row" role="group" aria-label="Platform"><span class="lbl">Platform</span>
+    <button class="fbtn" data-k="p" data-v="all" aria-pressed="true">All</button>
+    <button class="fbtn" data-k="p" data-v="IG" aria-pressed="false">Instagram</button>
+    <button class="fbtn" data-k="p" data-v="FB" aria-pressed="false">Facebook</button>
+    <button class="fbtn" data-k="p" data-v="LI" aria-pressed="false">LinkedIn</button>
+    <button class="fbtn" data-k="p" data-v="YT" aria-pressed="false">YouTube</button>
+    <button class="fbtn" data-k="p" data-v="NL" aria-pressed="false">Newsletter</button>
+  </div>
+  <div class="row" role="group" aria-label="Month"><span class="lbl">Month</span>
+    <button class="fbtn" data-k="m" data-v="all" aria-pressed="true">All</button>
+    <button class="fbtn" data-k="m" data-v="10" aria-pressed="false">October</button>
+    <button class="fbtn" data-k="m" data-v="11" aria-pressed="false">November</button>
+    <button class="fbtn" data-k="m" data-v="12" aria-pressed="false">December</button>
+  </div>
+  <div class="row">
+    <input type="search" id="q" placeholder="Search copy, e.g. Navratri, burn test, Lilac Luxe" aria-label="Search posts">
+    <label class="chk"><input type="checkbox" id="hideDone"> Hide posted</label>
+    <span class="count" id="count"></span>
+  </div>
+</div>
+
+<div id="list" class="wrap" style="gap:14px"></div>
+</div>
+
+<script src="posts.js"></script>
+<script>
+const PN={IG:"Instagram",FB:"Facebook",LI:"LinkedIn",YT:"YouTube",NL:"Newsletter"};
+const LIMITS={"Caption":2200,"Post":3000,"Title":100,"Description":5000};
+const MONTHS={"09":"September","10":"October","11":"November","12":"December"};
+const state={p:"all",m:"all",q:"",hide:false};
+let done={};
+try{done=JSON.parse(localStorage.getItem("bb-done")||"{}")||{}}catch(e){done={}}
+function saveDone(){try{localStorage.setItem("bb-done",JSON.stringify(done))}catch(e){}}
+const POSTS=(window.POSTS||[]).map((p,i)=>({...p,id:p.d+"-"+p.p+"-"+i})).sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0);
+
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const hl=s=>esc(s).replace(/\[fill[^\]]*\]/g,m=>`<mark>${m}</mark>`);
+const fullText=p=>p.c.map(([k,v])=>`${k.toUpperCase()}\n${v}`).join("\n\n");
+
+function copy(text,btn,pre){
+  const ok=()=>{const o=btn.textContent;btn.textContent="Copied";btn.classList.add("ok");setTimeout(()=>{btn.textContent=o;btn.classList.remove("ok")},1400)};
+  const fallback=()=>{ if(pre){const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent="Selected, press Ctrl/Cmd+C";setTimeout(()=>btn.textContent="Copy",2600)} };
+  try{ navigator.clipboard.writeText(text).then(ok,fallback) }catch(e){ fallback() }
+}
+
+function render(){
+  const list=document.getElementById("list");list.innerHTML="";
+  const q=state.q.toLowerCase();
+  const shown=POSTS.filter(p=>(state.p==="all"||p.p===state.p)&&(state.m==="all"||p.d.slice(5,7)===state.m)&&(!state.hide||!done[p.id])&&(!q||(p.t+" "+fullText(p)).toLowerCase().includes(q)));
+  const nDone=POSTS.filter(p=>done[p.id]).length;
+  document.getElementById("count").textContent=`${shown.length} shown · ${nDone}/${POSTS.length} posted`;
+  if(!shown.length){list.innerHTML=`<div class="empty">No posts match these filters.</div>`;return}
+  let lastM="";
+  shown.forEach(p=>{
+    const m=p.d.slice(5,7);
+    if(m!==lastM){const h=document.createElement("div");h.className="month";h.textContent=MONTHS[m]+" 2026";list.appendChild(h);lastM=m}
+    const el=document.createElement("article");el.className="post"+(done[p.id]?" done":"");
+    el.innerHTML=`<div class="phead"><span class="day">${p.day}</span><span class="tag p-${p.p}">${PN[p.p]}</span><span class="fmt">${esc(p.f)}</span>
+      <div class="acts"><button class="cbtn" data-all>Copy all</button><button class="dbtn" aria-pressed="${!!done[p.id]}">${done[p.id]?"Posted ✓":"Mark posted"}</button></div>
+      <h2>${esc(p.t)}</h2></div>
+      <div class="fields">${p.c.map(([k,v],i)=>{const lim=LIMITS[k];const n=v.length;
+        return `<div class="field"><div class="fh"><span class="name">${esc(k)}</span><span style="display:flex;gap:10px;align-items:center">${lim?`<span class="chars${n>lim?" over":""}">${n}/${lim}</span>`:""}<button class="cbtn" data-i="${i}">Copy</button></span></div><pre>${hl(v)}</pre></div>`}).join("")}</div>`;
+    el.querySelectorAll(".cbtn[data-i]").forEach(b=>b.addEventListener("click",()=>{const i=+b.dataset.i;copy(p.c[i][1],b,b.closest(".field").querySelector("pre"))}));
+    el.querySelector("[data-all]").addEventListener("click",e=>copy(fullText(p),e.currentTarget,el.querySelector(".fields")));
+    el.querySelector(".dbtn").addEventListener("click",()=>{done[p.id]?delete done[p.id]:done[p.id]=1;saveDone();render()});
+    list.appendChild(el);
+  });
+}
+document.querySelectorAll(".fbtn").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(`.fbtn[data-k="${b.dataset.k}"]`).forEach(x=>x.setAttribute("aria-pressed","false"));
+  b.setAttribute("aria-pressed","true");state[b.dataset.k]=b.dataset.v;render();
+}));
+document.getElementById("q").addEventListener("input",e=>{state.q=e.target.value;render()});
+document.getElementById("hideDone").addEventListener("change",e=>{state.hide=e.target.checked;render()});
+render();
+</script>
