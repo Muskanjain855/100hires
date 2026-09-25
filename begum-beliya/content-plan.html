@@ -1,0 +1,642 @@
+<title>Begum Beliya Content Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Hind:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#EDF1EE;      /* Narmada-mist neutral */
+  --paper:#F8FAF8;
+  --ink:#1F1A22;
+  --muted:#5B5560;
+  --line:#CBD3CE;
+  --plum:#5B2A52;        /* Ahilya plum */
+  --gold:#A8812F;        /* zari gold */
+  --teal:#1F6B69;        /* Narmada teal */
+  --leaf:#5E7A3A;        /* castor leaf */
+  --lilac:#C9B6D6;
+  --cocoon:#F2EBDD;
+  --on-plum:#F8F1F6;
+  --chip:#E1E7E3;
+  --display:"Rozha One", "Georgia", serif;
+  --body:"Hind", "Segoe UI", system-ui, sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --ground:#151217; --paper:#1D191F; --ink:#ECE6EA; --muted:#A99FA8; --line:#3A333C;
+    --plum:#D59BC8; --gold:#D5AE5C; --teal:#6FC1BC; --leaf:#A3C27A; --lilac:#6E5B7C;
+    --cocoon:#3A332A; --on-plum:#1B1119; --chip:#2A242C;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ground:#151217; --paper:#1D191F; --ink:#ECE6EA; --muted:#A99FA8; --line:#3A333C;
+  --plum:#D59BC8; --gold:#D5AE5C; --teal:#6FC1BC; --leaf:#A3C27A; --lilac:#6E5B7C;
+  --cocoon:#3A332A; --on-plum:#1B1119; --chip:#2A242C;
+}
+*{box-sizing:border-box}
+body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;padding-inline:16px;padding-block:0 64px}
+.wrap{max-width:1080px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);color:var(--plum)}
+h2{font-size:clamp(1.6rem,3.6vw,2.3rem);color:var(--plum)}
+h3{font-size:1.25rem}
+p{margin:0;max-width:68ch}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.muted{color:var(--muted)}
+.stack{display:flex;flex-direction:column;gap:14px}
+section{display:flex;flex-direction:column;gap:22px;padding-block:44px}
+
+/* Maheshwari border band: the reversible bugdi border as section divider */
+.border-band{height:18px;border-radius:2px;background:
+  repeating-linear-gradient(90deg,var(--plum) 0 14px,var(--gold) 14px 16px,var(--teal) 16px 22px,var(--gold) 22px 24px),
+  var(--plum);
+  box-shadow:inset 0 3px 0 var(--gold),inset 0 -3px 0 var(--gold)}
+
+/* hero */
+header.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:end;padding-block:48px 28px}
+header.hero .lede{font-size:1.15rem}
+.hero-swatch{aspect-ratio:4/5;max-width:100%;border-radius:4px;position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 50% 50%,var(--gold) 0 2.4px,transparent 3px) 0 0/26px 26px,
+    radial-gradient(circle at 50% 50%,var(--gold) 0 1.4px,transparent 2px) 13px 13px/26px 26px,
+    linear-gradient(160deg,#D9CBE3,#B9A1C9);}
+.hero-swatch::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;
+  background:repeating-linear-gradient(0deg,#5B2A52 0 6px,#A8812F 6px 8px,#1F6B69 8px 12px,#A8812F 12px 14px)}
+.hero-swatch span{position:absolute;left:14px;top:12px;font-family:var(--mono);font-size:.7rem;color:#3B2238;background:rgba(248,250,248,.8);padding:2px 6px;border-radius:2px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 20px;font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+
+.note{border-left:3px solid var(--gold);background:var(--paper);padding:14px 16px;border-radius:0 4px 4px 0}
+.note p{max-width:none}
+
+/* tables */
+.tscroll{overflow-x:auto;border:1px solid var(--line);border-radius:4px;background:var(--paper)}
+table{border-collapse:collapse;width:100%;min-width:820px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;background:var(--chip)}
+tr:last-child td{border-bottom:0}
+td.num{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+td b{color:var(--plum);font-weight:600}
+.steal{color:var(--teal);font-weight:500}
+.skip{color:var(--muted)}
+
+/* grids */
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.panel ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.pill{display:inline-block;font-family:var(--mono);font-size:.7rem;padding:2px 8px;border-radius:99px;background:var(--chip);color:var(--ink);white-space:nowrap}
+
+/* pillars */
+.pillar{display:grid;grid-template-columns:92px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.pillar:first-child{border-top:0}
+.pct{font-family:var(--display);font-size:2.2rem;line-height:1;color:var(--plum)}
+.pct small{display:block;font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.06em;margin-top:6px}
+.bar{height:8px;border-radius:2px;background:var(--chip);overflow:hidden;margin-top:8px;max-width:90px}
+.bar i{display:block;height:100%;background:var(--gold)}
+
+/* brand identity */
+.swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.sw{border-radius:4px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+.sw div{height:70px}
+.sw p{font-family:var(--mono);font-size:.72rem;padding:8px;line-height:1.35}
+
+/* mockups */
+.mocks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.mock{background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.mock-head{display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:.8rem;font-weight:600}
+.mock-head i{width:22px;height:22px;border-radius:50%;background:conic-gradient(var(--plum),var(--gold),var(--teal),var(--plum))}
+.mock-img{aspect-ratio:4/5;max-width:100%;position:relative;display:flex;align-items:flex-end;padding:16px;overflow:hidden}
+.mock-img .hook{position:relative;z-index:1;font-family:var(--display);font-size:1.35rem;line-height:1.15;color:#fff;background:rgba(31,26,34,.62);padding:8px 10px;border-radius:2px}
+.mock-img .fmt{position:absolute;top:10px;right:10px;z-index:1;font-family:var(--mono);font-size:.65rem;background:rgba(0,0,0,.45);color:#fff;padding:2px 6px;border-radius:2px}
+.mock-cap{padding:10px 12px 14px;font-size:.85rem;display:flex;flex-direction:column;gap:6px}
+.mock-cap .shot{font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.tx-maheshwari{background:
+  repeating-linear-gradient(0deg,transparent 0 60%,rgba(0,0,0,0) 60%),
+  repeating-linear-gradient(90deg,#1F6B69 0 26px,#A8812F 26px 28px,#1F6B69 28px 30px,#A8812F 30px 32px),#1F6B69}
+.tx-maheshwari::before{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:repeating-linear-gradient(0deg,#5B2A52 0 8px,#A8812F 8px 10px,#8E3B5E 10px 16px,#A8812F 16px 18px)}
+.tx-chanderi{background:
+  radial-gradient(circle,#E3C27A 0 2.6px,transparent 3.2px) 0 0/28px 28px,
+  radial-gradient(circle,#E3C27A 0 1.4px,transparent 2px) 14px 14px/28px 28px,
+  linear-gradient(170deg,#C9A7C9,#8E6A9C)}
+.tx-red{background:
+  radial-gradient(circle,#F0CF80 0 2px,transparent 2.6px) 0 0/22px 22px,
+  linear-gradient(180deg,#A3162B,#6E0E1E)}
+.tx-red::before{content:"";position:absolute;left:0;right:0;top:0;height:16%;background:repeating-linear-gradient(0deg,#C8A04A 0 3px,#6E0E1E 3px 5px)}
+.tx-cocoon{background:radial-gradient(ellipse 30px 46px at 30% 40%,#F4EEDF 0 60%,#D8CCB1 61% 70%,transparent 72%),
+  radial-gradient(ellipse 26px 40px at 64% 58%,#F4EEDF 0 60%,#D8CCB1 61% 70%,transparent 72%),
+  radial-gradient(ellipse 28px 42px at 46% 22%,#F4EEDF 0 60%,#D8CCB1 61% 70%,transparent 72%),
+  linear-gradient(160deg,#4E6B31,#2F4620)}
+.tx-ledger{background:repeating-linear-gradient(0deg,#F4EEDF 0 27px,#D9CFB9 27px 28px),#F4EEDF}
+.tx-ledger .hook{color:#3B2238;background:transparent}
+.tx-trunk{background:
+  linear-gradient(0deg,#6B4426 0 18%,transparent 18%),
+  repeating-linear-gradient(180deg,#8E3B5E 0 22px,#A8812F 22px 25px,#1F6B69 25px 44px,#A8812F 44px 47px,#C9B6D6 47px 66px,#A8812F 66px 69px),#8E3B5E}
+
+/* calendar */
+.cal-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fbtn{font-family:var(--mono);font-size:.78rem;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.fbtn[aria-pressed="true"]{background:var(--plum);color:var(--on-plum);border-color:var(--plum)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.82rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:2px;display:inline-block}
+.week{background:var(--paper);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.week-head{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line)}
+.week-head h3{color:var(--plum)}
+.week-head .dates{font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+.week-head .moment{font-size:.85rem;color:var(--muted);flex-basis:100%}
+.entry{display:grid;grid-template-columns:96px 118px 1fr;gap:12px;padding:12px 16px;border-top:1px solid var(--line)}
+.week-head + .entry{border-top:0}
+.entry .day{font-family:var(--mono);font-size:.8rem;font-variant-numeric:tabular-nums;color:var(--muted)}
+.entry .plat{display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.tag{font-family:var(--mono);font-size:.7rem;padding:2px 7px;border-radius:2px;color:#fff;white-space:nowrap}
+.fmt-l{font-size:.78rem;color:var(--muted)}
+.entry .t{font-weight:600}
+.entry .x{font-size:.9rem;color:var(--muted);margin-top:2px}
+.entry .pl{font-family:var(--mono);font-size:.68rem;color:var(--gold);margin-top:4px;letter-spacing:.04em}
+.p-IG{background:#8E3B5E}.p-YT{background:#A3162B}.p-LI{background:#1F5C8A}.p-FB{background:#3B5998}.p-NL{background:#7A6428}
+.empty{padding:14px 16px;color:var(--muted);font-size:.9rem}
+
+/* newsletter */
+.issues{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.issue{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.issue .no{font-family:var(--mono);font-size:.75rem;color:var(--gold)}
+.issue .subj{font-family:var(--display);font-size:1.2rem;color:var(--plum);line-height:1.2}
+.issue dl{margin:0;display:grid;grid-template-columns:78px 1fr;gap:4px 10px;font-size:.88rem}
+.issue dt{font-family:var(--mono);font-size:.72rem;color:var(--muted);padding-top:2px}
+.issue dd{margin:0}
+
+/* targets */
+.target-row td:first-child{font-weight:600}
+.meter{display:flex;align-items:center;gap:8px}
+.meter .track{flex:1;height:8px;background:var(--chip);border-radius:2px;position:relative;min-width:80px}
+.meter .fill{position:absolute;left:0;top:0;bottom:0;background:var(--teal);border-radius:2px}
+.meter .goal{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--plum)}
+
+ol.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
+.sources{font-size:.85rem;columns:2;column-gap:28px}
+.sources li{break-inside:avoid;margin-bottom:6px}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;padding-block:6px 0}
+nav.toc a{font-family:var(--mono);font-size:.76rem;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:4px 10px;background:var(--paper)}
+nav.toc a:hover{border-color:var(--plum)}
+
+@media (max-width:860px){
+  header.hero{grid-template-columns:1fr}
+  .hero-swatch{max-width:320px}
+  .grid3,.mocks{grid-template-columns:1fr 1fr}
+  .swatches{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:600px){
+  .grid2,.grid3,.mocks,.issues{grid-template-columns:1fr}
+  .swatches{grid-template-columns:repeat(2,1fr)}
+  .entry{grid-template-columns:1fr;gap:4px}
+  .entry .plat{flex-direction:row;align-items:center;gap:8px}
+  .pillar{grid-template-columns:1fr}
+  .sources{columns:1}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="stack">
+    <div class="eyebrow">Content strategy · 1 Oct – 31 Dec 2026 · Instagram, Facebook, LinkedIn, YouTube, newsletter</div>
+    <h1>Begum Beliya Content Plan</h1>
+    <p class="lede">Big handloom brands already own heritage and handloom stories on social media. None of them has built its social presence around silk that doesn't kill the silkworm. Begum Beliya weaves Ahimsa silk in Chanderi and Maheshwar, and that is the story to build these 90 days around. The plan starts on Gandhi Jayanti and runs through Navratri, Diwali and the wedding season.</p>
+    <div class="meta-row"><span>@labelbegumbeliya</span><span>Founder: Muskaan Jain, Balaghat</span><span>Woven in Chanderi &amp; Maheshwar, MP</span></div>
+  </div>
+  <div class="hero-swatch" role="img" aria-label="Illustration of a lilac Chanderi fabric with gold buti dots and a Maheshwari striped border"><span>Chanderi buti + Maheshwari border (illustration)</span></div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <a href="#landscape">Competitors</a><a href="#patterns">What works</a><a href="#gap">The gap</a><a href="#identity">Brand identity</a><a href="#pillars">Content buckets</a><a href="#platforms">Platforms</a><a href="#posts">Post designs</a><a href="#calendar">Calendar</a><a href="#newsletter">Newsletter</a><a href="#growth">30k plan</a><a href="#sources">Sources</a>
+</nav>
+
+<section>
+  <div class="note"><p><b>How this was researched.</b> This work environment blocked direct access to Instagram, Facebook, LinkedIn, YouTube and begumbeliya.com. The competitor analysis is based on web search results, press coverage, case studies and indexed social posts. It is not a scroll-through of each brand's feed. Follower counts are the most recent figures in search results (September 2026) and may be a little out of date. Replace them with live numbers before you share this. Anything marked <b>[fill]</b> needs a real number from your business, such as a price or a weaver's hours. Don't publish estimates in those places.</p></div>
+</section>
+
+<div class="border-band" aria-hidden="true"></div>
+
+<!-- LANDSCAPE -->
+<section id="landscape">
+  <div class="stack">
+    <div class="eyebrow">01 · Competitor landscape</div>
+    <h2>Thirteen brands, and what their feeds are made of</h2>
+    <p class="muted">These include saree, suit and kurta labels, sustainable fashion brands, and two brands that compete with you directly: one in Maheshwar and one in Ahimsa silk.</p>
+  </div>
+  <div class="tscroll">
+  <table>
+    <thead><tr><th>Brand</th><th>IG followers</th><th>What their content looks like</th><th>Main content buckets</th><th>Take this</th><th>Leave this</th></tr></thead>
+    <tbody>
+      <tr><td><b>Raw Mango</b><br><span class="muted">Sanjay Garg</span></td><td class="num">~630K</td><td>Campaigns shot like documentaries, where the sari is treated as a record of a community, a cluster or an era. There's very little promotional posting.</td><td>Campaign essays · cultural context · designer voice</td><td class="steal">Run each campaign like a short essay with a point of view</td><td class="skip">Big-budget shoots and politically risky themes</td></tr>
+      <tr><td><b>Suta</b><br><span class="muted">Sujata &amp; Taniya Biswas</span></td><td class="num">~500K<br><span class="muted">(2023 report)</span></td><td>Every saree gets a name and a short story. The founders drape the sarees themselves. Reels show real women in sarees on scooters and at chai stalls.</td><td>Named products · founder draping · everyday styling · community</td><td class="steal">Naming each saree and giving it a story. Having the founder on camera.</td><td class="skip">A mass-market mulmul price point</td></tr>
+      <tr><td><b>Okhai</b><br><span class="muted">Tata Trusts</span></td><td class="num">~405K</td><td>Handcrafted kurtas and suit sets, with lots of influencer try-ons. Its artisan impact numbers get repeated everywhere (30,000 artisans).</td><td>Try-ons · artisan impact · mirror work and embroidery education</td><td class="steal">One impact number that you repeat everywhere</td><td class="skip">Catalogue-style grids</td></tr>
+      <tr><td><b>Chidiyaa</b></td><td class="num">~394K</td><td>Hand-block-printed cotton and linen presented as "wearable art". Relaxed lifestyle shoots.</td><td>Lifestyle · print close-ups · organic fabric</td><td class="steal">A recognisable visual mood across every post</td><td class="skip">Positioning as a print-led label</td></tr>
+      <tr><td><b>Taneira</b><br><span class="muted">Titan / Tata</span></td><td class="num">~305K</td><td>Posts about GI tags and weaving clusters, Handloom Day campaigns, the Weavershala programme and the "Vegan Visions" plant-based sarees. On YouTube, "The Saree Expert" films and a Kanjeevaram film about the senses.</td><td>Weave education · weaver programmes · festive campaigns · innovation</td><td class="steal">Explainers on GI tags and authenticity. Their vegan range shows people want ethical silk.</td><td class="skip">A corporate, retail-chain tone</td></tr>
+      <tr><td><b>Karagiri</b></td><td class="num">~209K</td><td>Cinematic YouTube videos with slow motion and narration, try-ons, open pricing and video-call shopping. Heavy use of paid ads and haul or review creators.</td><td>Try-on · unboxing · creator reviews · offers</td><td class="steal">Try-on reels and seeding product to creators</td><td class="skip">Constant discounts and a "SALE" tone</td></tr>
+      <tr><td><b>Tilfi</b><br><span class="muted">Banaras</span></td><td class="num">~205K</td><td>Respectful Banarasi storytelling. The "Maestros of the Arts" YouTube series features classical musicians and dancers, and the Charbagh collection films explain their motifs.</td><td>Culture series · motif explainers · artisan lineage</td><td class="steal">A cultural series that sits alongside the products</td><td class="skip">Very long, slow edits that don't work in Reels</td></tr>
+      <tr><td><b>Anavila</b></td><td class="num">~153K</td><td>A quiet, minimal look with linen sarees and contrast selvedges. It reposts a lot of customer and influencer content.</td><td>Aesthetic grid · customer reposts · styling</td><td class="steal">Reposting customer content, after asking permission</td><td class="skip">Very little education, which you can do better</td></tr>
+      <tr><td><b>Ekaya Banaras</b><br><span class="muted">Palak Shah</span></td><td class="num">n/a</td><td>A founder-led brand on YouTube. Palak Shah does interviews such as "How to choose authentic Banarasi" in Hindi, plus Fortune 40 Under 40 features.</td><td>Founder authority · authenticity guides · press</td><td class="steal">The founder as the expert on spotting a real product, in Hindi</td><td class="skip">—</td></tr>
+      <tr><td><b>Fabindia</b></td><td class="num">large</td><td>Festive campaigns ("Handcrafted Diwali", "That Summer Feeling"), craft workshops in its Experience Centres, and a corporate LinkedIn.</td><td>Festive campaigns · craft techniques · workshops</td><td class="steal">Workshops and live sessions as content</td><td class="skip">A broad lifestyle catalogue</td></tr>
+      <tr><td><b>Jaypore</b></td><td class="num">n/a</td><td>A blog about craft stories under the line "Storytellers of Wonder", used to support search traffic.</td><td>Blog · craft stories · collections</td><td class="steal">Blog posts that answer Google searches</td><td class="skip">—</td></tr>
+      <tr><td><b>Rehwa Society / Rewa Handloom</b><br><span class="muted">Maheshwar</span></td><td class="num">small</td><td>Rehwa is a nonprofit founded by the Holkar family in 1978, with 200+ weavers and a strong heritage story. Both brands have a weak digital presence.</td><td>Heritage · catalogue</td><td class="steal">—</td><td class="skip">Their posting is a gap you can fill for Maheshwar</td></tr>
+      <tr><td><b>Aeshaane</b><br><span class="muted">Ahimsa silk</span></td><td class="num">small</td><td>A peace-silk label with product pages such as "Lotus stem Ahimsa silk saree", but not much storytelling on social.</td><td>Product · ethics copy</td><td class="steal">—</td><td class="skip">Nobody has taken the Ahimsa silk category on social media yet</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<!-- PATTERNS -->
+<section id="patterns">
+  <div class="stack">
+    <div class="eyebrow">02 · What's working across all of them</div>
+    <h2>Six patterns worth copying</h2>
+  </div>
+  <div class="grid3">
+    <div class="panel"><h3>A founder on camera</h3><p>Suta's sisters drape the sarees themselves, and Palak Shah explains authenticity in Hindi. Faces get more reach and trust than product shots.</p></div>
+    <div class="panel"><h3>Teaching people to spot the real thing</h3><p>Taneira's GI posts and Ekaya's "how to choose authentic" videos both answer the question every buyer has: am I being cheated?</p></div>
+    <div class="panel"><h3>Names and stories for each product</h3><p>Suta found that a saree with a name doesn't get thrown away. One customer called Rekha bought every Rekha saree.</p></div>
+    <div class="panel"><h3>Series, not one-off posts</h3><p>Tilfi's "Maestros of the Arts" and Raw Mango's campaigns give people a reason to come back and follow.</p></div>
+    <div class="panel"><h3>Real women and real places</h3><p>Suta shows scooters and chai stalls, and Okhai uses creator try-ons. Shoots that look lived in do better than studio shoots on Reels.</p></div>
+    <div class="panel"><h3>Festive moments tied to craft</h3><p>Handloom Day, Diwali and wedding season get the most attention, and the brands that do well link each festival to a weave.</p></div>
+  </div>
+  <div class="note"><p><b>How Instagram ranks posts in 2026:</b> DM shares count 3–5× more than likes for Reels, and original content is rewarded while reposts are penalised. Captions with searchable keywords now do better than long hashtag lists. "Trial Reels" let you test a Reel on non-followers before your followers see it. So make content people want to <i>send</i> to someone, like a silk test to show their mother or a colour guide for their Navratri group chat, and record original loom sound.</p></div>
+</section>
+
+<!-- GAP -->
+<section id="gap">
+  <div class="stack">
+    <div class="eyebrow">03 · Where Begum Beliya wins</div>
+    <h2>The gap: nobody explains Ahimsa silk well</h2>
+  </div>
+  <div class="grid2">
+    <div class="panel"><h3>What you have that the big brands don't</h3>
+      <ul>
+        <li><b>Ahimsa silk</b>, where the moth leaves the cocoon before the silk is spun. Eri silkworms feed on castor leaves, and castor needs far less water than mulberry.</li>
+        <li><b>Two GI weaving towns in one state.</b> Chanderi (GI 2005) and Maheshwar (GI 2010). Ahilyabai Holkar invited weavers from Surat and Mandu to Maheshwar, and is said to have designed the first Maheshwari sari herself.</li>
+        <li><b>A woman founder from Balaghat</b> who is already speaking publicly about Ahimsa silk, including at SAMVAAD Connect in Goa.</li>
+        <li><b>A regal name.</b> "Begum" brings a sense of royalty, which suits a luxury label with ethical values.</li>
+      </ul>
+    </div>
+    <div class="panel"><h3>Where competitors leave room</h3>
+      <ul>
+        <li>Taneira's vegan range shows that demand for ethical silk exists, but a large corporate brand can't be the face of it.</li>
+        <li>No big brand explains <i>how</i> silk is normally made, with the pupa boiled inside the cocoon. That's the most shareable fact in this category.</li>
+        <li>Maheshwar's own brands, like Rehwa and Rewa, post very little online, so no one is telling Maheshwar's story well.</li>
+        <li>LinkedIn is almost empty: no handloom founder there regularly posts the economics of the business.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note"><p><b>Positioning line to test:</b> "Royal Indian handloom, made without harming a single silkworm." Every post in the calendar supports this line.</p></div>
+</section>
+
+<div class="border-band" aria-hidden="true"></div>
+
+<!-- IDENTITY -->
+<section id="identity">
+  <div class="stack">
+    <div class="eyebrow">04 · Brand identity for social</div>
+    <h2>How Begum Beliya should look and sound</h2>
+    <p>Each colour in the palette comes from the brand's own world: the river at Maheshwar, zari, the eri silkworm's food plant and the cocoon. It also works as a set of colour-grading and text-overlay rules, so the feed looks consistent even when different people shoot it.</p>
+  </div>
+  <div class="swatches">
+    <div class="sw"><div style="background:#5B2A52"></div><p>Ahilya plum<br>#5B2A52<br>headlines, logo</p></div>
+    <div class="sw"><div style="background:#A8812F"></div><p>Zari gold<br>#A8812F<br>rules, borders</p></div>
+    <div class="sw"><div style="background:#1F6B69"></div><p>Narmada teal<br>#1F6B69<br>Maheshwar stories</p></div>
+    <div class="sw"><div style="background:#5E7A3A"></div><p>Castor leaf<br>#5E7A3A<br>Ahimsa lessons</p></div>
+    <div class="sw"><div style="background:#F2EBDD"></div><p>Cocoon ivory<br>#F2EBDD<br>text cards</p></div>
+  </div>
+  <div class="grid3">
+    <div class="panel"><h3>Voice</h3><ul><li>Warm Hinglish. Mostly English, with Hindi where it carries feeling ("haath ka kaam", "virasat").</li><li>Confident but not snobbish. Talk like a Begum sharing a secret, not a boutique showing off.</li><li>Always name the weaver and the town, and give real hours and counts.</li><li>Never write "elevate", "timeless elegance" or "curated".</li></ul></div>
+    <div class="panel"><h3>Visual rules</h3><ul><li>Shoot in natural light: the Narmada ghats, Chanderi fort and loom rooms.</li><li>In every Reel, make the first 1.5 seconds either hands or texture.</li><li>Put text overlays in a serif display font on cocoon ivory, with the Maheshwari border as the footer band.</li><li>Use one consistent warm colour grade. Avoid teal-orange LUTs.</li></ul></div>
+    <div class="panel"><h3>Recurring devices</h3><ul><li><b>Every saree gets a name and a card</b>, like Lilac Luxe, with its town, weaver, hours and yarn.</li><li><b>An Ahimsa tag</b> on every silk post: "0 silkworms harmed".</li><li><b>Original loom audio</b> under Reels instead of trending songs, at least half the time.</li></ul></div>
+  </div>
+</section>
+
+<!-- PILLARS -->
+<section id="pillars">
+  <div class="stack">
+    <div class="eyebrow">05 · Content buckets</div>
+    <h2>Six content buckets and how much of the mix each gets</h2>
+  </div>
+  <div class="panel" id="pillar-list"></div>
+</section>
+
+<!-- PLATFORMS -->
+<section id="platforms">
+  <div class="stack">
+    <div class="eyebrow">06 · Platform playbooks</div>
+    <h2>Post once, adapt it for each platform</h2>
+    <p>Film each piece once, then cut it four ways. The calendar below shows the main piece for each day. Unless it says otherwise, repurpose it using these rules.</p>
+  </div>
+  <div class="grid2">
+    <div class="panel"><h3><span class="tag p-IG">Instagram</span> Main platform</h3><ul><li><b>Weekly:</b> 5 Reels, 2 carousels, Stories every day (polls, behind the scenes, "which one?").</li><li>Run each Reel as a Trial Reel first. Boost the winners.</li><li>Use Collab posts with creators and weavers for at least 1 Reel a week.</li><li>Pin your 3 best posts: the Ahimsa explainer, the silk test and your founder story.</li></ul></div>
+    <div class="panel"><h3><span class="tag p-FB">Facebook</span> Older buyers who share a lot</h3><ul><li>Cross-post every Reel on the same day.</li><li>Add 2 Facebook-only posts a week: photo albums (colour guides and gifting lists) and a monthly Live.</li><li>Seed posts into saree and handloom Facebook groups with helpful content, not links.</li><li>This is where mothers and aunts buy, so write in Hindi-first versions.</li></ul></div>
+    <div class="panel"><h3><span class="tag p-LI">LinkedIn</span> Muskaan's profile first</h3><ul><li><b>4 posts a week from Muskaan's personal profile</b> and 2 from the company page, which reshares them.</li><li>Post about the economics of handloom, founder lessons, sustainability data and the talks you give.</li><li>Formats: text posts with one photo, PDF carousels, and a monthly essay.</li><li>Company pages rarely reach 30k followers organically. A founder profile can.</li></ul></div>
+    <div class="panel"><h3><span class="tag p-YT">YouTube</span> Searchable and long-lasting</h3><ul><li><b>1 long video every 2 weeks</b> (8–15 minutes), each targeting a search: "how ahimsa silk is made", "chanderi vs maheshwari", "how to identify pure silk".</li><li><b>5 Shorts a week</b> reused from Reels, with a different hook in the first 2 seconds.</li><li>Record in Hindi with English subtitles. Hindi search volume for sarees is huge.</li><li>Create playlists: Ahimsa Pathshala, Loom Se, Saree Care.</li></ul></div>
+  </div>
+</section>
+
+<div class="border-band" aria-hidden="true"></div>
+
+<!-- MOCKUPS -->
+<section id="posts">
+  <div class="stack">
+    <div class="eyebrow">07 · Post designs</div>
+    <h2>Six key posts, designed</h2>
+    <p class="muted">The fabric images below are illustrations, because I couldn't reach your product photos from this environment. Replace each one with the product named on its card. The shot note says what to film.</p>
+  </div>
+  <div class="mocks">
+    <div class="mock"><div class="mock-head"><i></i>labelbegumbeliya</div><div class="mock-img tx-cocoon"><span class="fmt">REEL · 30s</span><div class="hook">The moth left. Then we made your saree.</div></div><div class="mock-cap"><b>Cocoon Cam · Ahimsa launch</b><span>A timelapse of a moth coming out of an eri cocoon, then cutting to the yarn, then the loom.</span><span class="shot">Shot: macro lens on the cocoon tray. Original audio. 2 Oct</span></div></div>
+    <div class="mock"><div class="mock-head"><i></i>labelbegumbeliya</div><div class="mock-img tx-red"><span class="fmt">REEL · 20s</span><div class="hook">Burn test: is your silk real?</div></div><div class="mock-cap"><b>Silk test series</b><span>Burn a thread from polyester, then mulberry silk, then Ahimsa silk. Compare the smell, the ash and the flame.</span><span class="shot">Shot: black background, tongs, safe setup. 3 Oct</span></div></div>
+    <div class="mock"><div class="mock-head"><i></i>labelbegumbeliya</div><div class="mock-img tx-chanderi"><span class="fmt">CAROUSEL · 8</span><div class="hook">Chanderi or Maheshwari? 6 ways to tell them apart.</div></div><div class="mock-cap"><b>Weave explainer</b><span>Compare how sheer it is, the buti motifs, the reversible border, the weight, the GI year and the price range.</span><span class="shot">Product: Lilac Luxe next to a Maheshwari piece. 7 Oct</span></div></div>
+    <div class="mock"><div class="mock-head"><i></i>labelbegumbeliya</div><div class="mock-img tx-maheshwari"><span class="fmt">REEL · 35s</span><div class="hook">The queen who built a town for weavers</div></div><div class="mock-cap"><b>Royal Records · Ahilyabai</b><span>Ahilyabai Holkar's Maheshwar, told over footage of the ghats, then the fort, then the looms.</span><span class="shot">Shot: ghats at golden hour, a slow push-in on the border. 20 Oct</span></div></div>
+    <div class="mock"><div class="mock-head"><i></i>labelbegumbeliya</div><div class="mock-img tx-ledger"><span class="fmt">CAROUSEL · 7</span><div class="hook">Where the ₹[fill] you pay for this saree goes</div></div><div class="mock-cap"><b>Price transparency</b><span>A breakdown of yarn, weaver days, dye, finishing, packaging and margin. Only publish real numbers.</span><span class="shot">Design: ledger-style cards in cocoon ivory. 22 Oct</span></div></div>
+    <div class="mock"><div class="mock-head"><i></i>labelbegumbeliya</div><div class="mock-img tx-trunk"><span class="fmt">REEL · UGC</span><div class="hook">Show us your mother's trunk. #BeliyaTrunk</div></div><div class="mock-cap"><b>Beliya Circle · heirlooms</b><span>Followers send in family sarees and the story behind each one. Feature one every week.</span><span class="shot">Launch 14 Nov. Show the first reveal on 30 Nov</span></div></div>
+  </div>
+  <div class="panel"><h3>Product shot list to film first</h3><ul>
+    <li>Each saree three ways: flat lay in daylight, draped on a real woman walking, and a macro of the border and pallu.</li>
+    <li>Hands at the loom in Chanderi and Maheshwar, with 60 seconds of uninterrupted loom sound per weaver.</li>
+    <li>The eri cocoon tray, the empty cocoons after the moths leave, and the spinning. This is the proof behind "Ahimsa".</li>
+    <li>Muskaan speaking to camera: 10 short answers recorded in one session (why Ahimsa, why "Begum", why Balaghat, and so on).</li>
+    <li>9 Navratri drapes in the 2026 colours, all shot before 5 October.</li>
+  </ul></div>
+</section>
+
+<!-- CALENDAR -->
+<section id="calendar">
+  <div class="stack">
+    <div class="eyebrow">08 · Content calendar</div>
+    <h2>14 weeks, day by day</h2>
+    <p>These are the main posts. Instagram Stories go up every day, Reels go to Facebook and YouTube Shorts the same day, and LinkedIn posts come from Muskaan's profile unless marked "Page".</p>
+  </div>
+  <div class="cal-tools" role="group" aria-label="Filter by platform">
+    <button class="fbtn" data-f="all" aria-pressed="true">All</button>
+    <button class="fbtn" data-f="IG" aria-pressed="false">Instagram</button>
+    <button class="fbtn" data-f="FB" aria-pressed="false">Facebook</button>
+    <button class="fbtn" data-f="LI" aria-pressed="false">LinkedIn</button>
+    <button class="fbtn" data-f="YT" aria-pressed="false">YouTube</button>
+    <button class="fbtn" data-f="NL" aria-pressed="false">Newsletter</button>
+  </div>
+  <div class="legend"><span><i class="dot p-IG"></i>Instagram</span><span><i class="dot p-FB"></i>Facebook</span><span><i class="dot p-LI"></i>LinkedIn</span><span><i class="dot p-YT"></i>YouTube</span><span><i class="dot p-NL"></i>Newsletter</span></div>
+  <div class="stack" id="weeks"></div>
+</section>
+
+<div class="border-band" aria-hidden="true"></div>
+
+<!-- NEWSLETTER -->
+<section id="newsletter">
+  <div class="stack">
+    <div class="eyebrow">09 · Newsletter · every other Thursday</div>
+    <h2>"Begum ki Chitthi": seven letters</h2>
+    <p>Write each issue as a personal letter from Muskaan, not a sale email. Every issue has the same five sections: <b>Kahani</b> (a story, about 350 words), <b>Seekho</b> (one thing to learn), <b>Pehno</b> (one look with a product link), <b>Karigar</b> (one weaver) and <b>Aapki Baari</b> (one question readers can reply to). Grow the list with the reader question on Instagram, a website pop-up offering a "Silk Authenticity Guide" PDF, and a sign-up link in the bio.</p>
+  </div>
+  <div class="issues" id="issues"></div>
+</section>
+
+<!-- GROWTH -->
+<section id="growth">
+  <div class="stack">
+    <div class="eyebrow">10 · Reaching 30k per platform</div>
+    <h2>What 30,000 followers in 90 days takes</h2>
+    <p>That means about 330 new followers a day on each platform. Good content won't get there alone. It also needs collaborations and some ad spend. Here's a realistic range for each platform, and what it would take to reach 30k. Update the ranges once you share your current follower counts.</p>
+  </div>
+  <div class="tscroll">
+  <table>
+    <thead><tr><th>Platform</th><th>Realistic with this plan</th><th>Reaching 30k requires</th><th>vs 30k goal</th></tr></thead>
+    <tbody>
+      <tr class="target-row"><td>Instagram</td><td class="num">+12k – 30k</td><td>5 Reels a week, 1 creator collab a week, and 2–3 breakout Reels boosted with ads (roughly ₹30–50k/month). Navratri and the silk test are the most likely to go viral.</td><td><div class="meter"><div class="track"><div class="fill" style="width:70%"></div><div class="goal" style="left:calc(100% - 2px)"></div></div></div></td></tr>
+      <tr class="target-row"><td>Facebook</td><td class="num">+6k – 30k</td><td>Reels cross-posted daily and shareable photo albums. Reaching 30k almost certainly needs page-follow ads aimed at women aged 35–60 in Tier-1 and Tier-2 cities.</td><td><div class="meter"><div class="track"><div class="fill" style="width:45%"></div><div class="goal" style="left:calc(100% - 2px)"></div></div></div></td></tr>
+      <tr class="target-row"><td>LinkedIn (Muskaan)</td><td class="num">+4k – 12k</td><td>4 posts a week, 20 thoughtful comments a day on sustainability and D2C founders' posts, and 2 LinkedIn Lives. The company page grows by less. Treat 30k as a 6–9 month goal.</td><td><div class="meter"><div class="track"><div class="fill" style="width:30%"></div><div class="goal" style="left:calc(100% - 2px)"></div></div></div></td></tr>
+      <tr class="target-row"><td>YouTube</td><td class="num">+2k – 10k</td><td>This depends on one Short going viral. Five Shorts a week gives you about 65 chances. Long videos keep bringing in search views long after the 90 days.</td><td><div class="meter"><div class="track"><div class="fill" style="width:25%"></div><div class="goal" style="left:calc(100% - 2px)"></div></div></div></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="grid2">
+    <div class="panel"><h3>Ways to grow faster</h3><ul>
+      <li><b>Creator seeding:</b> give 15 sarees to micro-creators (10–100k followers) who post about saree styling, sustainability, vegan living or Jain lifestyle. Post as Collabs so their followers see your handle.</li>
+      <li><b>Jain and vegan communities:</b> Diwali is also Mahavira's Nirvana day. Ahimsa silk fits Jain values naturally, so reach out to community pages.</li>
+      <li><b>Weaver collabs:</b> invite weavers as Collab authors on Reels.</li>
+      <li><b>Giveaway:</b> run the Name-the-Saree contest (12 Dec). The winner's name goes on the tag, and entrants tag 2 friends and follow.</li>
+      <li><b>Press:</b> pitch "Diwali without silkworm deaths" to lifestyle editors in mid-October.</li>
+    </ul></div>
+    <div class="panel"><h3>Numbers to check every week</h3><ul>
+      <li>Share of reach from non-followers (aim for more than 60% on Reels)</li>
+      <li>Shares and saves per 1,000 reach, which Instagram now weights most</li>
+      <li>Follows per 1,000 reach, by content bucket. Put more into the winners.</li>
+      <li>Newsletter open rate (aim for more than 40%) and reply count</li>
+      <li>Website sessions from social, and DMs asking for prices</li>
+    </ul></div>
+  </div>
+  <div class="panel"><h3>Weekly production routine for a small team</h3>
+    <ol class="steps">
+      <li><b>Monday:</b> review last week's numbers and pick 2 winners to boost or remix.</li>
+      <li><b>Tuesday:</b> shoot for the week (drapes, products, Muskaan to camera). Use one location and several outfits.</li>
+      <li><b>Wednesday:</b> edit 5 Reels and 3 extra Shorts versions, and design 2 carousels.</li>
+      <li><b>Thursday:</b> write LinkedIn posts and the newsletter (every other week), and schedule everything in Meta Business Suite.</li>
+      <li><b>Every day:</b> 20 minutes replying to comments and DMs in the first hour after posting, and 3 Stories.</li>
+      <li><b>Once a month:</b> visit Chanderi or Maheshwar to film weaver content, and interview one weaver.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- SOURCES -->
+<section id="sources">
+  <div class="stack"><div class="eyebrow">11 · Sources</div><h2>Where the research came from</h2></div>
+  <ul class="sources">
+    <li><a href="https://www.instagram.com/labelbegumbeliya/">Begum Beliya on Instagram</a></li>
+    <li><a href="https://in.linkedin.com/company/begum-beliya">Begum Beliya on LinkedIn</a></li>
+    <li><a href="https://www.facebook.com/begumbeliyahandloom/">Begum Beliya Handlooms on Facebook</a></li>
+    <li><a href="https://www.begumbeliya.com/about">begumbeliya.com/about</a></li>
+    <li><a href="https://samvaadconnect.com/muskaan-jain-redefining-fashion-with-ahimsa-silk-and-purpose/">SAMVAAD: Muskaan Jain and Ahimsa silk</a></li>
+    <li><a href="https://www.nykaafashion.com/designers/begum-beliya/c/16396">Begum Beliya on Nykaa Fashion</a></li>
+    <li><a href="https://www.thevoiceoffashion.com/fabric-of-india/features/breaking-good-with-raw-mangos-brand-campaigns-4590">The Voice of Fashion on Raw Mango campaigns</a></li>
+    <li><a href="https://eshe.in/2023/03/04/sujata-and-taniya-biswas-suta-fashion-label/">eShe on Suta</a></li>
+    <li><a href="https://www.whatmore.ai/customer-stories/how-suta-is-using-shoppable-videos-to-ace-storytelling/">Whatmore on Suta's storytelling</a></li>
+    <li><a href="https://cases.iima.ac.in/index.php/suta-how-two-sisters-used-social-media-to-successfully-build-a-saree-brand-in-india.html">IIMA case study: Suta</a></li>
+    <li><a href="https://www.businesstoday.in/lifestyle/fashion/story/festive-fashion-vegan-sarees-and-the-weavers-story-taneira-ceo-decodes-the-brands-growth-playbook-495148-2025-09-22">Business Today on Taneira's playbook</a></li>
+    <li><a href="https://www.tata.com/newsroom/community/taneira-weavershala-threads-of-change">Tata: Taneira Weavershala</a></li>
+    <li><a href="https://www.instagram.com/taneira_sarees/">Taneira on Instagram</a></li>
+    <li><a href="https://www.tilfi.com/blogs/art-culture/maestros-of-the-arts">Tilfi: Maestros of the Arts</a></li>
+    <li><a href="https://www.instagram.com/tilfi_banaras/">Tilfi on Instagram</a></li>
+    <li><a href="https://www.instagram.com/karagiri_ethnic/">Karagiri on Instagram</a></li>
+    <li><a href="https://dotcreative.in/blog/grow-your-saree-business-through-video-content">DotCreative on saree video marketing</a></li>
+    <li><a href="https://www.tata.com/newsroom/business/okhai-online-marketplace">Tata: Okhai online</a></li>
+    <li><a href="https://www.instagram.com/anavila_m/">Anavila on Instagram</a></li>
+    <li><a href="https://www.instagram.com/chidiyaaonline/">Chidiyaa on Instagram</a></li>
+    <li><a href="https://www.youtube.com/watch?v=PHGPgUpbwF0">Ekaya: how to choose authentic Banarasi</a></li>
+    <li><a href="https://www.adgully.com/post/15871/fabindia-brings-that-summer-feeling-campaign-to-life-with-craft-led-summer-2026-collection">Adgully on Fabindia Summer 2026</a></li>
+    <li><a href="https://blog.jaypore.com/">Jaypore blog</a></li>
+    <li><a href="https://rehwasociety.org/">Rehwa Society</a></li>
+    <li><a href="https://www.aeshaane.com/collections/ahimsa-silk-saree">Aeshaane Ahimsa silk</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Ahimsa_silk">Wikipedia: Ahimsa silk</a></li>
+    <li><a href="https://www.wanderingsilk.org/post/what-is-eri-silk">Wandering Silk: what is eri silk</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Chanderi_sari">Wikipedia: Chanderi sari</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Maheshwari_saree">Wikipedia: Maheshwari saree</a></li>
+    <li><a href="https://panchang.org/october-2026-hindu-festivals/">October 2026 festival dates</a></li>
+    <li><a href="https://www.devaastha.com/blogs/festivals/navratri-9-colours-meaning-and-use">Navratri 2026 colours</a></li>
+    <li><a href="https://www.socialpilot.co/blog/instagram-reels-algorithm">SocialPilot: Reels algorithm 2026</a></li>
+    <li><a href="https://www.ted.com/talks/anju_kadam_the_100_saree_pact">TED: The 100 Saree Pact</a></li>
+  </ul>
+</section>
+
+</div>
+
+<script>
+const PILLARS = {
+  AH:{n:"Ahimsa Pathshala", pct:25, d:"Teach people about Ahimsa silk: how normal silk is made, how eri and peace silk differ, silk tests and myths. This is the bucket nobody else owns, and it gets the most shares.", ex:"Cocoon Cam · Burn test · \"Is Ahimsa silk dull?\" myths"},
+  WA:{n:"Begum's Wardrobe", pct:25, d:"Product-led styling: drapes, occasion lookbooks, festive colours and try-ons, with every saree named and given a card.", ex:"9 Navratri drapes · 7-function wedding wardrobe · 1 saree 4 ways"},
+  LO:{n:"Loom Se (From the Loom)", pct:20, d:"Named weavers in Chanderi and Maheshwar, loom sound, hours of work, price breakdowns and a day in the town.", ex:"Loom sound Reels · \"Where your ₹ goes\" · Meet the weaver"},
+  MD:{n:"Muskaan's Diary", pct:15, d:"Building the brand in public from Balaghat: decisions, mistakes, numbers and talks. This runs mostly on LinkedIn and Stories.", ex:"Why \"Begum\" · Slow Friday essay · 10 weeks of posting, in numbers"},
+  RR:{n:"Royal Records", pct:10, d:"The history behind the weaves: Ahilyabai Holkar, Chanderi muslin under royal patronage, GI tags. This gives the brand name meaning.", ex:"The queen who designed a sari · Chanderi's 1930s silk switch"},
+  BC:{n:"Beliya Circle", pct:5, d:"Community and customer content: #BeliyaTrunk heirlooms, Name-the-Saree, customer drapes and reader letters.", ex:"#BeliyaTrunk reveals · Name-the-Saree contest"}
+};
+
+const WEEKS = [
+ {h:"The Ahimsa launch", r:"28 Sep – 4 Oct", m:"Gandhi Jayanti (2 Oct) is the natural launch date for a brand built on ahimsa.", e:[
+  ["Tue 29 Sep","IG","Reel","Teaser: \"Most silk is made by boiling the worm inside its cocoon. Ours isn't.\"","A 15-second hook with a black screen, then a cocoon, then the Begum Beliya logo. Test it as a Trial Reel first.","AH"],
+  ["Wed 30 Sep","LI","Founder post","Why I named an ethical silk label \"Begum\"","Your origin story from Balaghat. Pin it to your profile.","MD"],
+  ["Thu 1 Oct","NL","Issue #1","Begum ki Chitthi #1 goes out","See the Newsletter section.","AH"],
+  ["Fri 2 Oct","IG","Reel + Collab","Cocoon Cam: \"The moth left. Then we made your saree.\"","The main launch Reel, posted on Gandhi Jayanti. Cross-post to Facebook.","AH"],
+  ["Fri 2 Oct","YT","Long video","How Ahimsa silk is made, from cocoon to saree (Hindi, English subtitles)","Target the search \"ahimsa silk\". 10 minutes. Cut 3 Shorts from it.","AH"],
+  ["Sat 3 Oct","IG","Reel","Burn test: is your silk real?","Polyester, then mulberry, then Ahimsa silk. Ask viewers to \"send this to someone who buys silk\".","AH"],
+  ["Sun 4 Oct","FB","Photo album","Ahimsa is also a fabric: Gandhi, non-violence and silk","A 6-image album in Hindi first. Share it into handloom groups.","RR"]]},
+ {h:"Two towns, one state", r:"5 – 11 Oct", m:"Introduce Chanderi and Maheshwar before Navratri. Navratri starts 11 Oct.", e:[
+  ["Mon 5 Oct","IG","Reel","60 seconds of a Chanderi loom, no music","Original audio from the loom. Text on screen: \"1 hour = [fill] cm of fabric\".","LO"],
+  ["Tue 6 Oct","LI","Founder post","What a GI tag actually protects, and what it doesn't","Chanderi got GI status in 2005 and Maheshwari in 2010. Explain how fakes get around it.","RR"],
+  ["Wed 7 Oct","IG","Carousel","Chanderi or Maheshwari? 6 ways to tell them apart","Lilac Luxe as the hero product. Built to be saved.","AH"],
+  ["Thu 8 Oct","LI","Page","Company page: meet the two towns we weave in","A photo carousel as a PDF.","LO"],
+  ["Fri 9 Oct","IG","Reel","\"9 days, 9 handwoven drapes. Which one are you?\"","Navratri series teaser. Poll in Stories.","WA"],
+  ["Sat 10 Oct","FB","Photo album","Navratri 2026 colour guide, with dates","Orange 11 · White 12 · Red 13 · Royal Blue 14 · Yellow 15 · Green 16 · Grey 17 · Purple 18 · Peacock Green 19. Made to be shared in family WhatsApp groups.","WA"],
+  ["Sun 11 Oct","IG","Reel","Navratri Day 1: Orange","A drape tutorial in 20 seconds. Every day links to the product card.","WA"]]},
+ {h:"Navratri: 9 colours from 2 towns", r:"12 – 18 Oct", m:"A Reel every day in that day's colour, which makes an easy series.", e:[
+  ["Mon 12 → Sun 18","IG","Daily Reel","Days 2–8: White, Red, Royal Blue, Yellow, Green, Grey, Purple","Use the same format every day: 3 seconds of fabric, then the drape, then the name card. Lilac Luxe for Purple on 18 Oct. Cut each one to Shorts.","WA"],
+  ["Tue 13 Oct","LI","Founder post","What 9 days of Navratri mean for a weaver's order book","Show how festive demand hits weavers, with real figures.","MD"],
+  ["Thu 15 Oct","NL","Issue #2","Begum ki Chitthi #2 goes out","","WA"],
+  ["Fri 16 Oct","YT","Long video","Maheshwar: the town a queen built for weavers","Ahilyabai Holkar, the Narmada ghats and a loom visit. 12 minutes.","RR"],
+  ["Sat 17 Oct","IG","Collab Reel","Garba night in a handwoven saree, with a garba creator","Tests whether handloom holds up for dancing. Posted as a Collab.","WA"],
+  ["Sun 18 Oct","FB","Live","Navratri styling Live: bring your saree questions","30 minutes in Hindi.","BC"]]},
+ {h:"Dussehra and the royal story", r:"19 – 25 Oct", m:"Dussehra is 20 Oct. Shift the focus from festival buying to value and history.", e:[
+  ["Mon 19 Oct","IG","Reel + Carousel","Day 9: Peacock Green, plus \"Vote for your favourite of the 9\"","The recap carousel gets comments.","WA"],
+  ["Tue 20 Oct","IG","Reel","The queen who designed a sari herself","Ahilyabai Holkar and the first Maheshwari sari. A Dussehra story.","RR"],
+  ["Wed 21 Oct","LI","Founder post","What worked and what didn't in our Navratri series","Share real reach and sales numbers. Founders reshare posts like this.","MD"],
+  ["Thu 22 Oct","IG","Carousel","Where the ₹[fill] you pay for this saree goes","Yarn, weaver days, dye, finishing and margin. Only publish real numbers.","LO"],
+  ["Fri 23 Oct","IG","Reel","Why Chanderi feels like air: the 1930s silk switch","Chanderi weavers moved from a cotton warp to silk in the 1930s. A short history.","RR"],
+  ["Sat 24 Oct","FB","Post","Karwa Chauth pre-orders: 3 red Chanderi looks","A Hindi-first carousel.","WA"]]},
+ {h:"Karwa Chauth and gifting", r:"26 Oct – 1 Nov", m:"Karwa Chauth is 29 Oct. Begin gifting content for Diwali.", e:[
+  ["Mon 26 Oct","IG","Reel","A Karwa Chauth red that isn't Banarasi","3 drapes in handwoven red Chanderi.","WA"],
+  ["Tue 27 Oct","IG","Reel","Mother-in-law vs daughter-in-law: one saree styled two ways","A relatable, funny Reel people will share with family.","WA"],
+  ["Wed 28 Oct","LI","Founder post","Why handloom brands should publish their price breakdowns","A contrarian take that links back to the 22 Oct carousel.","MD"],
+  ["Thu 29 Oct","NL","Issue #3","Begum ki Chitthi #3 goes out","","WA"],
+  ["Fri 30 Oct","YT","Long video","How to identify real silk and real handloom at home (5 tests)","Targets the search \"how to identify pure silk\", which gets steady searches all year.","AH"],
+  ["Sat 31 Oct","IG","Carousel","Diwali gifting guide: under ₹[fill], ₹[fill] and ₹[fill]","Dupattas, stoles and sarees. Built to be saved and shared.","WA"]]},
+ {h:"Dhanteras and Diwali", r:"2 – 8 Nov", m:"Dhanteras is 6 Nov and Diwali is 8 Nov. For Jains, Diwali also marks Mahavira's Nirvana.", e:[
+  ["Mon 2 Nov","IG","Reel","\"Dhanteras: buy one thing that will last 50 years\"","The heirloom angle: show a Maheshwari saree that has been in a family for 30 years.","WA"],
+  ["Tue 3 Nov","LI","Founder post","What the festive season means for 1 weaver family, in numbers","Real income before and after the season, shared with the family's consent.","LO"],
+  ["Wed 4 Nov","IG","Carousel","Diwali is also the day of Mahavira, the teacher of ahimsa","Links Jain heritage to the Ahimsa silk story. Share it with Jain community pages.","AH"],
+  ["Fri 6 Nov","FB","Live","Dhanteras gifting Live with Muskaan","Show products live and answer questions about authenticity.","WA"],
+  ["Sat 7 Nov","IG","Reel","Diwali in Chanderi: how our weavers celebrate","Behind the scenes, filmed with consent. Original audio.","LO"],
+  ["Sun 8 Nov","LI","Page","Company page: a Diwali thank-you naming every weaver","A carousel of weaver portraits.","LO"]]},
+ {h:"After Diwali: care and heirlooms", r:"9 – 15 Nov", m:"Bhai Dooj is 11 Nov and Children's Day is 14 Nov. Focus on saree care and start the UGC campaign.", e:[
+  ["Mon 9 Nov","IG","Reel","5 things never to do to your silk saree after Diwali","Metal hangers, perfume on zari, never refolding, plastic covers, direct sun. A saveable list.","AH"],
+  ["Wed 11 Nov","IG","Reel","Bhai Dooj: brothers guess the saree price","A light, shareable Reel.","WA"],
+  ["Wed 11 Nov","LI","Founder post","Nykaa Fashion vs our own website: what our first festive season taught me","Lessons about marketplaces vs selling directly.","MD"],
+  ["Thu 12 Nov","NL","Issue #4","Begum ki Chitthi #4 goes out","","LO"],
+  ["Fri 13 Nov","YT","Long video","Saree care masterclass: storing silk, zari and Chanderi","Muslin wraps, neem leaves and refolding every 3 months.","AH"],
+  ["Sat 14 Nov","IG","Reel + Stories","Launch #BeliyaTrunk: \"Show us your mother's saree\"","A Children's Day tie-in: the sarees we grew up around.","BC"]]},
+ {h:"Wedding season, part 1", r:"16 – 22 Nov", m:"The wedding season peaks. Present handloom as what a wedding guest should wear.", e:[
+  ["Mon 16 Nov","IG","Carousel","7 functions, 1 wedding: a handwoven guest wardrobe","Mehendi, haldi, sangeet, wedding, reception, puja, farewell.","WA"],
+  ["Tue 17 Nov","IG","Reel","1 saree, 4 drapes, 4 functions","A drape tutorial. Hook: \"Stop buying 4 outfits.\"","WA"],
+  ["Wed 18 Nov","LI","Founder post","The economics of a weaver's month","Wages, hours and input costs. Why fair pricing matters.","LO"],
+  ["Thu 19 Nov","IG","Collab Reel","With a bridal makeup artist: what looks best with a Maheshwari border","Reach the artist's bridal audience.","WA"],
+  ["Sat 21 Nov","FB","Post","\"Ask your mother\": which wedding saree does she still keep?","Asks for comments. Collect stories for #BeliyaTrunk.","BC"],
+  ["Sun 22 Nov","IG","Reel","Chanderi suit sets for winter weddings and the office","Only if suit sets are in stock. Otherwise swap in dupattas.","WA"]]},
+ {h:"Slow Friday", r:"23 – 29 Nov", m:"Black Friday is 27 Nov. Take a stance and don't run a sale.", e:[
+  ["Tue 24 Nov","IG","Reel","\"We're not doing a Black Friday sale. Here's why.\"","A deliberately divisive post that invites debate in the comments.","MD"],
+  ["Thu 26 Nov","NL","Issue #5","Begum ki Chitthi #5 goes out","","MD"],
+  ["Fri 27 Nov","LI","Founder essay","Slow Friday: discounts come from somewhere","The LinkedIn post most likely to spread this quarter.","MD"],
+  ["Fri 27 Nov","IG","Carousel","What a 70%-off handloom saree really costs someone","Keep it factual, with no claims against any named brand.","LO"],
+  ["Fri 27 Nov","YT","Long video","A day in Chanderi: from fort to loom","A mini documentary. 12–15 minutes.","LO"],
+  ["Sun 29 Nov","FB","Photo album","Wedding-guest lookbook, Hindi first","","WA"]]},
+ {h:"Heirlooms", r:"30 Nov – 6 Dec", m:"Feature the #BeliyaTrunk submissions.", e:[
+  ["Mon 30 Nov","IG","Reel","#BeliyaTrunk reveal #1: \"Her mother's 1985 Maheshwari\"","UGC restyled by the team. Tag the person who sent it.","BC"],
+  ["Wed 2 Dec","IG","Carousel","Cocoon to closet in 9 steps","The evergreen Ahimsa explainer. Pin it.","AH"],
+  ["Wed 2 Dec","LI","Founder post","Handloom's biggest problem isn't demand. It's proof.","Traceability, fakes and why you name every weaver.","MD"],
+  ["Thu 3 Dec","IG","Live","Instagram Live with a weaver (Hindi)","Q&amp;A with a weaver. Save it to a highlight.","LO"],
+  ["Sat 5 Dec","FB","Post","Customer story: why she chose Ahimsa silk for her wedding","A testimonial, shared with permission.","BC"]]},
+ {h:"Winter and myths", r:"7 – 13 Dec", m:"Cold weather brings new styling questions.", e:[
+  ["Mon 7 Dec","IG","Reel","Is silk warm? Layering a saree for winter","A shawl, a sweater blouse and a Chanderi dupatta.","WA"],
+  ["Tue 8 Dec","IG","Carousel","Ahimsa silk myths: it isn't dull, isn't weak and isn't always expensive","Answers the objections people raise in DMs.","AH"],
+  ["Thu 10 Dec","NL","Issue #6","Begum ki Chitthi #6 goes out","","BC"],
+  ["Fri 11 Dec","YT","Long video","Meet the weaver: [fill] hours to make one saree","A portrait film of one weaver.","LO"],
+  ["Fri 11 Dec","LI","Founder post","10 weeks of posting every day for a handloom label: the numbers","Follower, reach and sales data. Other founders reshare posts like this.","MD"],
+  ["Sat 12 Dec","IG","Reel","Contest: \"Name this saree\"","The winner's name goes on the tag. Entrants tag 2 friends and follow.","BC"]]},
+ {h:"Gifts and the contest", r:"14 – 20 Dec", m:"Christmas and New Year gifting. Announce the contest winner.", e:[
+  ["Mon 14 Dec","IG","Carousel","Christmas and New Year gifts: stoles and dupattas under ₹[fill]","","WA"],
+  ["Wed 16 Dec","LI","Page","Company page: our quarter in numbers (weavers, hours, silkworms spared)","Your version of Okhai's impact number.","LO"],
+  ["Thu 17 Dec","IG","Reel","Contest winner: meet the saree she named","Film her reaction.","BC"],
+  ["Sat 19 Dec","FB","Post","Contest winner announcement plus a reshare of the gift guide","","BC"]]},
+ {h:"Christmas", r:"21 – 27 Dec", m:"A quieter week. Keep it personal.", e:[
+  ["Tue 22 Dec","IG","Reel","Secret Santa: a handwoven gift under ₹[fill]","","WA"],
+  ["Thu 24 Dec","NL","Issue #7","Begum ki Chitthi #7 goes out","","MD"],
+  ["Fri 25 Dec","YT","Long video","Balaghat to Goa: the Begum Beliya story","The founder documentary, including the SAMVAAD talk.","MD"],
+  ["Sat 26 Dec","LI","Founder post","The year in review: what I'd do differently","","MD"]]},
+ {h:"The year in threads", r:"28 Dec – 3 Jan", m:"Wrap up the quarter and tease 2027.", e:[
+  ["Mon 28 Dec","IG","Reel","2026 in 60 seconds: every saree we wove","A montage with loom audio underneath.","LO"],
+  ["Wed 30 Dec","IG","Carousel","Your 5 most-saved posts of the year, plus a 2027 teaser","","BC"],
+  ["Thu 31 Dec","LI","Founder post","3 things handloom brands should do in 2027","","MD"]]}
+];
+
+const ISSUES = [
+ ["#1 · Thu 1 Oct","Why we'll never kill a silkworm","Kahani: the day Muskaan learned how silk is made. Seekho: mulberry vs eri vs peace silk in 3 lines. Pehno: the launch saree. Karigar: the spinner. Aapki Baari: \"Did you know silk was made this way?\""],
+ ["#2 · Thu 15 Oct","Nine colours from two towns","Kahani: the colours of Navratri in Chanderi. Seekho: the dates and colours. Pehno: days 5–9 drapes. Karigar: a Chanderi dyer. Aapki Baari: your Navratri colour story."],
+ ["#3 · Thu 29 Oct","How to tell a real Chanderi (and gift one)","Kahani: a buyer who was sold a fake. Seekho: a 5-point authenticity checklist. Pehno: the Diwali gifting guide. Karigar: a Maheshwar weaver. Aapki Baari: who are you gifting this year?"],
+ ["#4 · Thu 12 Nov","What your saree's price actually pays for","Kahani: one saree's journey through 6 people's hands. Seekho: the ₹[fill] breakdown. Pehno: the wedding guest edit. Karigar: weaver wages explained. Aapki Baari: would you pay more for traceability?"],
+ ["#5 · Thu 26 Nov","Why there's no Black Friday sale here","Kahani: the Slow Friday letter. Seekho: cost-per-wear maths. Pehno: a 3-saree wedding capsule. Karigar: loom-hours per saree. Aapki Baari: your oldest piece of clothing."],
+ ["#6 · Thu 10 Dec","The heirloom issue","Kahani: 3 #BeliyaTrunk stories. Seekho: storing silk through winter. Pehno: winter layering. Karigar: the oldest weaver we work with. Aapki Baari: name this saree (contest link)."],
+ ["#7 · Thu 24 Dec","A year in threads","Kahani: Muskaan's year-end letter. Seekho: the year in numbers. Pehno: the 2027 teaser. Karigar: thank-you notes from weavers. Aapki Baari: what should we weave next? (readers vote)"]
+];
+
+// pillars
+const pl = document.getElementById("pillar-list");
+Object.values(PILLARS).forEach(p=>{
+  const d=document.createElement("div");d.className="pillar";
+  d.innerHTML=`<div><div class="pct">${p.pct}%<small>OF POSTS</small></div><div class="bar"><i style="width:${p.pct*4}%"></i></div></div>
+  <div class="stack" style="gap:6px"><h3>${p.n}</h3><p>${p.d}</p><p class="muted" style="font-size:.88rem">Examples: ${p.ex}</p></div>`;
+  pl.appendChild(d);
+});
+
+// newsletter
+const iss=document.getElementById("issues");
+ISSUES.forEach(([no,subj,body])=>{
+  const parts=body.split(/\.\s(?=Seekho|Pehno|Karigar|Aapki)/);
+  const rows=parts.map(s=>{const i=s.indexOf(":");return `<dt>${s.slice(0,i)}</dt><dd>${s.slice(i+1).trim().replace(/\.$/,"")}</dd>`}).join("");
+  const el=document.createElement("div");el.className="issue";
+  el.innerHTML=`<div class="no">${no}</div><div class="subj">${subj}</div><dl>${rows}</dl>`;
+  iss.appendChild(el);
+});
+
+// calendar
+const PN={IG:"Instagram",FB:"Facebook",LI:"LinkedIn",YT:"YouTube",NL:"Newsletter"};
+const weeksEl=document.getElementById("weeks");
+function render(f){
+  weeksEl.innerHTML="";
+  WEEKS.forEach((w,i)=>{
+    const rows=w.e.filter(e=>f==="all"||e[1]===f);
+    const box=document.createElement("div");box.className="week";
+    box.innerHTML=`<div class="week-head"><h3>Week ${i+1} · ${w.h}</h3><span class="dates">${w.r}</span><span class="moment">${w.m}</span></div>`+
+      (rows.length?rows.map(e=>`<div class="entry"><div class="day">${e[0]}</div><div class="plat"><span class="tag p-${e[1]}">${PN[e[1]]}</span><span class="fmt-l">${e[2]}</span></div><div><div class="t">${e[3]}</div>${e[4]?`<div class="x">${e[4]}</div>`:""}<div class="pl">${PILLARS[e[5]].n.toUpperCase()}</div></div></div>`).join(""):`<div class="empty">Nothing on this platform this week beyond the standard reposts.</div>`);
+    weeksEl.appendChild(box);
+  });
+}
+render("all");
+document.querySelectorAll(".fbtn").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".fbtn").forEach(x=>x.setAttribute("aria-pressed","false"));
+  b.setAttribute("aria-pressed","true");render(b.dataset.f);
+}));
+</script>
